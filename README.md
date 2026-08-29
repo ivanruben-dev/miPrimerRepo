@@ -1,2 +1,7 @@
 # miPrimerRepo
-Mi primer repositorio
+
+Mi primer repositorio. Yujuu!
+
+Mi primer contribución local para Github
+
+Un commit más desde Github
